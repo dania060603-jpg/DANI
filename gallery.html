@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Image Map, Thumbnails &amp; Media</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">DANIA— ᨳଓ .</a>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html">Biodata</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="family.html">Family</a></li>
+          <li><a class="active" href="gallery.html">Gallery</a></li>
+          <li><a href="interests.html">Interests</a></li>
+        </ul>
+      </nav>
+      <div class="clock-pill" id="liveClock">Loading clock...</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>GALLERY OF DANIA</h1>
+      <p>Click the left, center, or right zones on the interactive image map below to explore different parts of my story.</p>
+    </section>
+
+    <section class="card">
+      <h2>INTERACT WITH ME!</h2>
+      <div style="text-align:center;">
+        <img
+          src="C:\Users\User\Downloads\WhatsApp Image 2026-12-08 at 11.48.54 PM.jpeg"
+          alt="Interactive Image Map showing Brass & Band, Education, and Family Roots"
+          usemap="#daniaMap"
+          width="600"
+          height="210"
+          style="max-width:100%; height:auto; border-radius:14px;"
+        />
+        <map name="daniaMap">
+          <area shape="rect" coords="20,25,195,185" href="experience.html" alt="Go to Marching Band Experience" title="Brass &amp; Green Phoenix Marching Band" />
+          <area shape="rect" coords="212,25,387,185" href="education.html" alt="Go to Education" title="Education Timeline" />
+          <area shape="rect" coords="405,25,580,185" href="family.html" alt="Go to Family Background" title="Sabah, Sarawak, Kajang &amp; Melaka Family" />
+        </map>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2></h2>
+        <div class="thumb-card">
+          <a href="biodata.html">
+            <img src="C:\Users\User\Downloads\WhatsApp Image 2026-12-08 at 11.56.15 PM.jpeg"
+            <div class="accent-green">Biodata Thumb</div>
+          </a>
+        </div>
+        <div class="thumb-card">
+          <a href="experience.html">
+            <img src="C:\Users\User\Downloads\band.jpeg"
+            <div class="accent-blue">Band Thumb</div>
+          </a>
+        </div>
+        <div class="thumb-card">
+          <a href="education.html">
+            <img src="C:\Users\User\Downloads\WhatsApp Image 2026-12-09 at 12.04.58 AM.jpeg"
+            <div class="accent-green">Education Thumb</div>
+          </a>
+        </div>
+        <div class="thumb-card">
+          <a href="family.html">
+            <img src="C:\Users\User\Downloads\WhatsApp Image 2026-12-08 at 10.44.57 PM.jpeg"
+            <div class="accent-blue">Family Thumb</div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    ⋆˚꩜｡Dania Athirah binti Dahlan Bahrin &bull; 2026 &bull; Gallery Page
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
